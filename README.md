@@ -1,26 +1,36 @@
 ## Hi there 👋
-# Hey there! I'm Akshay Kumar Borra 👋
+# 👋 Hey, I'm Akshay Kumar Borra
 
-### CSE Student | Cybersecurity 🔐 | Blockchain ⛓️ | IoT 🌐
+<div align="center">
 
-Welcome to my GitHub profile!
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=CSE+Student+%F0%9F%92%BB;Cybersecurity+Enthusiast+%F0%9F%94%90;Exploring+Blockchain+%26+IoT;Building+and+Learning+Every+Day" />
 
-I'm a Computer Science Engineering student passionate about exploring emerging technologies, building innovative projects, and learning how technology can solve real-world problems.
+</div>
+
+---
 
 ### 🚀 About Me
 
-- &#x20;🎓 Computer Science Engineering Student
+- 🎓 Computer Science Engineering Student
 - 🔐 Interested in Cybersecurity
 - ⛓️ Exploring Blockchain Technology
 - 🌐 Curious about Internet of Things (IoT)
 - 💻 Currently learning C Programming and Web Development
-- 🤝 Interested in hackathons, collaboration and open-source projects
+- 🤝 Interested in hackathons and open-source projects
 
-### 🛠️ Technologies & Tools
+### 💻 Tech Stack
 
-- **Languages:** C, HTML, CSS
-- **Tools:** Git, GitHub, VS Code
-- **Exploring:** Cybersecurity, Blockchain, IoT
+**Languages & Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=c,html,css" />
+</p>
+
+**Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
 
 ### 🎯 Current Goals
 
@@ -29,17 +39,29 @@ I'm a Computer Science Engineering student passionate about exploring emerging t
 - Explore cybersecurity and emerging technologies.
 - Contribute to collaborative projects.
 
-### 📂 Featured Projects
+### 📊 GitHub Statistics
 
-Coming soon! Stay tuned as I build and share more projects.
+<div align="center">
+
+  <img src="https://github-readme-stats.vercel.app/api?username=akshay81942-oss&show_icons=true&theme=tokyonight&hide_border=true" width="48%" />
+
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshay81942-oss&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
+
+</div>
 
 ### 🌐 Connect With Me
 
-- GitHub: [@akshay81942-oss](https://github.com/akshay81942-oss)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akshay81942-oss)
 
 ---
 
-⭐ *Learning, building and improving one commit at a time.*
+<div align="center">
+
+  ⭐ *Learning, Building, and Improving One Commit at a Time.*
+
+</div>
+
+
 
 
 <!--
