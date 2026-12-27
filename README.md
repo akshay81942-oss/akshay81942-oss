@@ -16,10 +16,6 @@
 ## 🛠️ Tech Stack
 <img src="https://skillicons.dev/icons?i=c,html,css,git,github,vscode&theme=dark" />
 
-## 🔥 GitHub Streak
-<div align="center">
-<img src="https://streak-stats.demolab.com/?user=akshay81942-oss&theme=tokyonight&hide_border=true" />
-</div>
 
 ## 🐍 Contributions
 <div align="center">
