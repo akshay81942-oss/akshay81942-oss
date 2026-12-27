@@ -26,7 +26,10 @@
 <img src="https://raw.githubusercontent.com/akshay81942-oss/akshay81942-oss/output/snake.svg" width="100%" />
 </div>
 
-
+## 🔥 GitHub Streak
+<div align="center">
+<img src="https://streak-stats.demolab.com/?user=akshay81942-oss&theme=tokyonight&hide_border=true" />
+</div>
 
 <!--
 **akshay81942-oss/akshay81942-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
