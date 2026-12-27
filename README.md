@@ -1,100 +1,94 @@
 ## Hi there 👋
-\<!-- ANIMATED HEADER -->
+&#x20;\<div align="center">
 
-\<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:17105A,100:00E5FF&height=210&section=header&text=AKSHAY%20KUMAR%20BORRA&fontSize=34&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=CYBERSECURITY%20%7C%20BLOCKCHAIN%20%7C%20IoT&descAlignY=60&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:050816,45:17105A,100:00E5FF\&height=210\&section=header\&text=AKSHAY%20KUMAR%20BORRA\&fontSize=34\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=CYBERSECURITY%20%7C%20BLOCKCHAIN%20%7C%20IoT\&descAlignY=60\&descSize=16)" width="100%"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:7B2FF7&height=200&section=header&text=AKSHAY%20KUMAR%20BORRA&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Code%20%7C%20Secure%20%7C%20Innovate&descAlignY=60&descSize=18](https://capsule-render.vercel.app/api?type=waving\&color=0:090979,50:00D4FF,100:7B2FF7\&height=200\&section=header\&text=AKSHAY%20KUMAR%20BORRA\&fontSize=35\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=38\&desc=Code%20%7C%20Secure%20%7C%20Innovate\&descAlignY=60\&descSize=18)" width="100%" />
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+digital+space+%F0%9F%91%8B;Computer+Science+Engineering+Student+%F0%9F%92%BB;Exploring+Cybersecurity+%F0%9F%94%90;Blockchain+%26+IoT+Enthusiast+%E2%9A%A1;Turning+Ideas+Into+Code+%F0%9F%9A%80](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=00D4FF\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+digital+space+%F0%9F%91%8B;Computer+Science+Engineering+Student+%F0%9F%92%BB;Exploring+Cybersecurity+%F0%9F%94%90;Blockchain+%26+IoT+Enthusiast+%E2%9A%A1;Turning+Ideas+Into+Code+%F0%9F%9A%80)" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=00E5FF&center=true&vCenter=true&width=650&lines=Cybersecurity+Enthusiast+%F0%9F%94%90;Exploring+Ethical+Hacking;Learning+Network+Security;Blockchain+%26+IoT+Explorer;Building+a+More+Secure+Digital+World](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=19\&pause=1000\&color=00E5FF\&center=true\&vCenter=true\&width=650\&lines=Cybersecurity+Enthusiast+%F0%9F%94%90;Exploring+Ethical+Hacking;Learning+Network+Security;Blockchain+%26+IoT+Explorer;Building+a+More+Secure+Digital+World)" />
 
 \</div>
 
 ---
 
-## 🧑‍💻 WHO AM I?
+## 🔐 `01 // WHO AM I?`
 
-```yaml
-Name: Akshay Kumar Borra
-Role: CSE Student
-Interests:
-  - Cybersecurity
-  - Blockchain Technology
-  - Internet of Things (IoT)
-Currently_Learning:
-  - C Programming
-  - Web Development
-  - Git & GitHub
-Mindset: Learn | Build | Improve
+```text
+> NAME       : AKSHAY KUMAR BORRA
+> ROLE       : COMPUTER SCIENCE STUDENT
+> PRIMARY    : CYBERSECURITY
+> BRANCHES   : BLOCKCHAIN | IoT
+> INTEREST   : ETHICAL HACKING
+> STATUS     : CONSTANTLY LEARNING
+> MISSION    : EXPLORE. SECURE. INNOVATE.
 ```
 
-## ⚡ TECH ARSENAL
+I'm a Computer Science Engineering student with a strong interest in **Cybersecurity**. I'm exploring digital security, ethical hacking, network security and emerging technologies while building my programming foundations.
+
+## 🛡️ `02 // CYBERSECURITY INTERESTS`
 
 \<div align="center">
 
-### Languages
-
-\<img src="[https://skillicons.dev/icons?i=c,html,css&theme=dark](https://skillicons.dev/icons?i=c,html,css\&theme=dark)" />
-
-### Tools & Platforms
-
-\<img src="[https://skillicons.dev/icons?i=git,github,vscode,windows&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,windows\&theme=dark)" />
+\<img src="[https://img.shields.io/badge/Network%20Security-00E5FF?style=for-the-badge&logo=protonvpn&logoColor=black](https://img.shields.io/badge/Network%20Security-00E5FF?style=for-the-badge\&logo=protonvpn\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Ethical%20Hacking-7B2FF7?style=for-the-badge&logo=kalilinux&logoColor=white](https://img.shields.io/badge/Ethical%20Hacking-7B2FF7?style=for-the-badge\&logo=kalilinux\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Digital%20Security-17105A?style=for-the-badge&logo=letsencrypt&logoColor=white](https://img.shields.io/badge/Digital%20Security-17105A?style=for-the-badge\&logo=letsencrypt\&logoColor=white)"/>
 
 \</div>
 
-## 🔐 AREAS I'M EXPLORING
+## ⛓️ `03 // ACADEMIC BRANCHES`
+
+| Domain           | Areas of Interest                      |
+| :--------------- | :------------------------------------- |
+| 🔐 Cybersecurity | Ethical Hacking, Network Security      |
+| ⛓️ Blockchain    | Decentralized Systems, Smart Contracts |
+| 🌐 IoT           | Connected Devices, Embedded Systems    |
+
+## 💻 `04 // TECH ARSENAL`
+
+**Programming Languages**
 
 \<div align="center">
-
-| 🔒 Cybersecurity |   ⛓️ Blockchain  |       🌐 IoT      |
-| :--------------: | :--------------: | :---------------: |
-| Digital Security | Decentralization | Connected Devices |
-|  Ethical Hacking |  Smart Contracts |  Embedded Systems |
-
+\<img src="[https://skillicons.dev/icons?i=c,html,css&theme=dark](https://skillicons.dev/icons?i=c,html,css\&theme=dark)"/>
 \</div>
 
-## 🚀 MY DEVELOPER JOURNEY
+**Tools & Platforms**
 
-- 🌱 Building strong programming fundamentals.
-- 💻 Creating practical development projects.
-- 🏆 Participating in hackathons.
-- 🔍 Exploring cybersecurity and emerging technologies.
-- 🤝 Learning collaboration through GitHub.
+\<div align="center">
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,linux\&theme=dark)"/>
+\</div>
 
-## 📊 GITHUB PERFORMANCE
+## 🚀 `05 // CURRENT MISSIONS`
+
+- 🔐 Strengthening cybersecurity fundamentals.
+- 🌐 Learning networking and Linux fundamentals.
+- 💻 Improving C programming skills.
+- 🛠️ Exploring web development.
+- ⛓️ Understanding blockchain technology.
+- 🏆 Participating in hackathons and collaborative projects.
+
+## 📊 `06 // GITHUB SYSTEM STATUS`
 
 \<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=akshay81942-oss&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF&icon_color=7B2FF7](https://github-readme-stats.vercel.app/api?username=akshay81942-oss\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D4FF\&icon_color=7B2FF7)" width="48%" />
+\<img src="[https://github-readme-stats.vercel.app/api?username=akshay81942-oss&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=9D4EDD&text_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=akshay81942-oss\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00E5FF\&icon_color=9D4EDD\&text_color=FFFFFF)" width="48%"/>
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akshay81942-oss&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D4FF](https://github-readme-stats.vercel.app/api/top-langs/?username=akshay81942-oss\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=00D4FF)" width="48%" />
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akshay81942-oss&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=akshay81942-oss\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=050816\&title_color=00E5FF\&text_color=FFFFFF)" width="48%"/>
 
 \<br/>
 
-\<img src="[https://streak-stats.demolab.com?user=akshay81942-oss&theme=tokyonight&hide_border=true&background=0D1117](https://streak-stats.demolab.com?user=akshay81942-oss\&theme=tokyonight\&hide_border=true\&background=0D1117)" width="70%" />
+\<img src="[https://streak-stats.demolab.com?user=akshay81942-oss&theme=tokyonight&hide_border=true&background=050816&ring=00E5FF&fire=9D4EDD&currStreakLabel=00E5FF](https://streak-stats.demolab.com?user=akshay81942-oss\&theme=tokyonight\&hide_border=true\&background=050816\&ring=00E5FF\&fire=9D4EDD\&currStreakLabel=00E5FF)" width="75%"/>
 
 \</div>
 
-## 🌐 CONNECT WITH ME
+## 🎯 `07 // THE MISSION`
+
+**Learn to understand systems. Explore to discover vulnerabilities. Build to make technology safer.**
 
 \<div align="center">
 
-\<a href="[https://github.com/akshay81942-oss](https://github.com/akshay81942-oss)"> \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-181717?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+\<img src="[https://komarev.com/ghpvc/?username=akshay81942-oss&style=for-the-badge&color=7B2FF7&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=akshay81942-oss\&style=for-the-badge\&color=7B2FF7\&label=PROFILE+VISITORS)"/>
 
-\<br/>\<br/>
+### 🔐 THINK. EXPLORE. SECURE.
 
-\<img src="[https://komarev.com/ghpvc/?username=akshay81942-oss&style=for-the-badge&color=blueviolet](https://komarev.com/ghpvc/?username=akshay81942-oss\&style=for-the-badge\&color=blueviolet)" />
+*Building knowledge. Strengthening security. One commit at a time.*
 
-\</div>
-
----
-
-\<div align="center">
-
-### ⚡ THINK. CODE. SECURE. INNOVATE.
-
-*Building my future, one commit at a time.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,50:00D4FF,100:090979&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7B2FF7,50:00D4FF,100:090979\&height=100\&section=footer)" width="100%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:00E5FF,50:17105A,100:050816&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:00E5FF,50:17105A,100:050816\&height=110\&section=footer)" width="100%"/>
 
 \</div>
 
